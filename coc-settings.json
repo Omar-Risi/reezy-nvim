@@ -1,0 +1,33 @@
+{
+  "clangd.arguments": [
+    "--background-index",
+    "--clang-tidy",
+    "--header-insertion=iwyu",
+    "--completion-style=detailed",
+    "--function-arg-placeholders"
+  ],
+
+  "coc.preferences.formatOnSave": true,
+  "coc.preferences.extensionUpdateCheck": "never",
+  "[php]": { "coc.preferences.formatOnSave": false },
+
+  "suggest.noselect": true,
+  "diagnostic.virtualText": true,
+  "diagnostic.errorSign": "E",
+  "diagnostic.warningSign": "W",
+
+  "prettier.onFormatProvider": true,
+
+  "emmet.includeLanguages": {
+    "blade": "html",
+    "javascriptreact": "html",
+    "typescriptreact": "html"
+  },
+
+  "tailwindCSS.includeLanguages": {
+    "blade": "html"
+  },
+
+  "Lua.diagnostics.globals": ["vim"],
+  "Lua.workspace.checkThirdParty": false
+}
