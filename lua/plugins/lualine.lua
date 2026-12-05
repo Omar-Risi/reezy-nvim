@@ -36,7 +36,14 @@ return {
             },
           },
           { "filetype", icon_only = true, separator = "", padding = { left = 1, right = 0 } },
-          { "filename", path = 1 }, -- path relative to cwd
+          {
+            "filename",
+            path = 1,
+            fmt = function(s)
+              if vim.bo.filetype == "netrw" then return "Explorer" end
+              return s
+            end,
+          }, -- path relative to cwd
         },
 
         lualine_x = {
