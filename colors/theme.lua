@@ -70,23 +70,3 @@ hl("CocMenuSel", { bg = c.bg_hl })
 hl("DiffAdd", { bg = "#1f2d1f" })
 hl("DiffChange", { bg = "#2a2a1c" })
 hl("DiffDelete", { bg = "#2d1f1f" })
-
--- Netrw
-hl("netrwDir", { fg = c.blue, bold = true })
-hl("netrwClassify", { fg = c.dim }) -- trailing / * @ markers
-hl("netrwExe", { fg = c.green })
-hl("netrwSymLink", { fg = c.cyan, italic = true })
-hl("netrwTreeBar", { fg = c.bg_hl }) -- the tree guide lines
-hl("netrwPlain", { fg = c.fg })
-hl("netrwLink", { fg = c.cyan })
-hl("netrwComment", { fg = c.dim, italic = true })
-hl("netrwMarkFile", { fg = c.bg, bg = c.yellow }) -- files you've marked with mf
-hl("netrwHelpCmd", { fg = c.purple })
-hl("netrwVersion", { fg = c.dim })
-hl("netrwList", { fg = c.fg })
-hl("netrwCompress", { fg = c.orange })
-hl("netrwData", { fg = c.orange })
-hl("netrwDoc", { fg = c.orange })
-hl("netrwLib", { fg = c.purple })
-hl("netrwMakefile", { fg = c.yellow })
-hl("netrwTags", { fg = c.dim })

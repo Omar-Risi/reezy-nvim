@@ -40,7 +40,7 @@ return {
             "filename",
             path = 1,
             fmt = function(s)
-              if vim.bo.filetype == "netrw" then return "Explorer" end
+              if vim.bo.filetype:find("^snacks_picker") then return "Explorer" end
               return s
             end,
           }, -- path relative to cwd
